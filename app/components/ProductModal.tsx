@@ -89,11 +89,11 @@ export default function ProductModal({ isOpen, onClose, product }: ProductModalP
           {/* Left Side - Product Images Gallery */}
           <div className="relative">
             {/* Main Image */}
-            <div className="bg-gray-100 rounded-xl p-6 flex items-center justify-center mb-4">
+            <div className="bg-white rounded-xl p-6 flex items-center justify-center mb-4 border border-neutral-100">
               <img
                 src={productImages[selectedImageIndex]}
                 alt={product.name}
-                className="w-full h-full object-contain max-h-80"
+                className="w-full h-full object-contain max-h-80 mix-blend-multiply"
               />
             </div>
 
@@ -104,16 +104,16 @@ export default function ProductModal({ isOpen, onClose, product }: ProductModalP
                   <button
                     key={index}
                     onClick={() => setSelectedImageIndex(index)}
-                    className={`bg-gray-100 rounded-lg p-2 flex items-center justify-center cursor-pointer transition-all duration-200 ${
+                    className={`bg-white border border-neutral-100 rounded-lg p-2 flex items-center justify-center cursor-pointer transition-all duration-200 ${
                       selectedImageIndex === index
                         ? 'ring-2 ring-[#F97316] ring-offset-2'
-                        : 'hover:bg-gray-200'
+                        : 'hover:border-neutral-300'
                     }`}
                   >
                     <img
                       src={img}
                       alt={`${product.name} view ${index + 1}`}
-                      className="w-full h-16 object-cover rounded"
+                      className="w-full h-16 object-contain rounded mix-blend-multiply"
                     />
                   </button>
                 ))}

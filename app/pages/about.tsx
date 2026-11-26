@@ -445,7 +445,7 @@ export default function AboutPage() {
           </p>
           <div className="flex flex-col xs:flex-row gap-2.5 xs:gap-3 sm:gap-4 justify-center items-center max-w-md xs:max-w-none mx-auto">
             <a
-              href="/user/product"
+              href="/#products"
               className="w-full xs:w-auto inline-block text-white px-5 py-2 xs:px-6 xs:py-2.5 sm:px-7 sm:py-3 md:px-8 md:py-3 rounded-lg text-sm xs:text-base sm:text-lg font-semibold hover:opacity-90 transition-all shadow-lg"
               style={{backgroundColor: '#F97316'}}
             >

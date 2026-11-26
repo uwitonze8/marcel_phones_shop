@@ -237,7 +237,7 @@ export default function AuthenticityContent() {
               </p>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
                 <a
-                  href="/user/product"
+                  href="/#products"
                   className="inline-block bg-white text-gray-900 px-6 sm:px-7 md:px-8 py-2.5 sm:py-3 rounded-lg font-semibold hover:bg-gray-100 transition-all text-sm sm:text-base"
                 >
                   Browse Products

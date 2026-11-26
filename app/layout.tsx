@@ -25,16 +25,16 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Marcel Phones Shop",
-  description: "",
+  title: "N&M Phones Shop",
+  description: "Official N&M Phones Shop - Premium Phones and Gadgets",
   icons: {
     icon: [
-      { url: "/logo2.png" },
-      { url: "/logo2.png", sizes: "32x32", type: "image/png" },
-      { url: "/logo2.png", sizes: "16x16", type: "image/png" },
+      { url: "/nm-logo.jpg" },
+      { url: "/nm-logo.jpg", sizes: "32x32", type: "image/jpeg" },
+      { url: "/nm-logo.jpg", sizes: "16x16", type: "image/jpeg" },
     ],
-    shortcut: "/logo2.png",
-    apple: "/logo2.png",
+    shortcut: "/nm-logo.jpg",
+    apple: "/nm-logo.jpg",
   },
 };
 
